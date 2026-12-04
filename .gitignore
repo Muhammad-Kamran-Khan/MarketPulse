@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+data/raw/*
+!data/raw/README.md
+reports/*.json
+!reports/README.md

@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "marketpulse-db"
+version = "1.0.0"
+description = "A reproducible PostgreSQL e-commerce analytics and database engineering project."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "MarketPulse Project"}]
+dependencies = [
+  "psycopg[binary]>=3.2,<4"
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0,<10", "ruff>=0.6,<1"]
+
+[project.scripts]
+marketpulse = "marketpulse.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"

@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the MarketPulse software and separately cite the Olist dataset when using its data."
+title: "MarketPulse: E-Commerce Delivery Reliability & Customer Intelligence"
+version: 1.0.0
+type: software
+license: MIT
+authors:
+  - name: "MarketPulse Project Contributor"
+keywords:
+  - PostgreSQL
+  - database engineering
+  - e-commerce analytics
+  - data quality
+  - query benchmarking
